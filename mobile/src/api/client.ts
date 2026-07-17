@@ -11,7 +11,7 @@ const extra = (Constants.expoConfig?.extra ?? {}) as {
 };
 
 export const API_BASE_URL =
-  process.env.EXPO_PUBLIC_API_BASE_URL ?? extra.apiBaseUrl ?? "http://localhost:4000/api";
+  process.env.EXPO_PUBLIC_API_BASE_URL ?? extra.apiBaseUrl ?? "https://backend.thebyteflare.com/api";
 export const WS_URL =
   process.env.EXPO_PUBLIC_WS_URL ?? extra.wsUrl ?? "ws://localhost:4000/ws";
 

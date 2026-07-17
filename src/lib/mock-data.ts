@@ -1,6 +1,6 @@
 // Mock data + a thin API client stub for the self-hosted MongoDB/Node backend.
 // Replace the BASE_URL and wire real fetch() calls when the backend is up.
-export const API_BASE_URL = import.meta.env.VITE_API_BASE_URL ?? "http://localhost:4000/api";
+export const API_BASE_URL = import.meta.env.VITE_API_BASE_URL ?? "http://backend.thebyteflare.com/api/";
 
 export type Trend = "BULLISH" | "BEARISH" | "SIDEWAYS";
 export type PositionSide = "LONG" | "SHORT";
